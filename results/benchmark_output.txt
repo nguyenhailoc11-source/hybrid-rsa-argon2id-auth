@@ -1,0 +1,11 @@
+==============================================================================
+HYBRID CRYPTOGRAPHIC AUTHENTICATION BENCHMARK (100 Accounts | 1000 Login Requests)
+==============================================================================
+Method                       |  Reg Total (ms) |  Avg Auth / Req (ms) | Breach Safety
+------------------------------------------------------------------------------
+Plaintext (Control)          |            0.01 |               0.0000 | CRITICAL (Instant Leak)
+MD5 (Unsalted)               |            0.06 |               0.0003 | BROKEN (Rainbow / GPU)
+SHA-256 (Fast Hash)          |            0.04 |               0.0003 | WEAK (Fast GPU Brute-Force)
+Argon2id Only (64 MiB)       |         4423.30 |                42.97 | HIGH (Transit Unprotected)
+Hybrid RSA + Argon2id        |         4377.14 |                44.52 | DEFENSE-IN-DEPTH (Transit+DB)
+==============================================================================
