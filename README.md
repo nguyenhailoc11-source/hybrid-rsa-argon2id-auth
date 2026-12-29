@@ -30,7 +30,7 @@ Implemented from first principles in [`src/modular_math.py`](./src/modular_math.
 - **Euler's Totient Theorem & RSA Trapdoor**: For distinct large primes $p, q$ with $n = p \cdot q$ and $\varphi(n) = (p - 1)(q - 1)$, choose $1 < e < \varphi(n)$ with $\gcd(e, \varphi(n)) = 1$, and compute private exponent $d \equiv e^{-1} \pmod{\varphi(n)}$ via the **Extended Euclidean Algorithm**:
   $$C \equiv M^e \pmod{n}, \qquad M \equiv C^d \equiv M^{ed} \equiv M^{1 + k\varphi(n)} \equiv M \pmod{n}$$
 - **Chinese Remainder Theorem (CRT)**: Accelerates modular exponentiation and solves pairwise coprime congruence systems $x \equiv a_i \pmod{m_i}$.
-- **Textbook Verification Example (Report Section 3.4)**: With $p = 11, q = 13 \Rightarrow n = 143, \varphi(n) = 120, e = 7 \Rightarrow d = 103$, character `'A'` ($M = 65$) encrypts to $C = 65^7 \bmod 143 = 51$ and decrypts via $51^{103} \bmod 143 = 65$.
+- **Textbook Verification Example**: With $p = 11, q = 13 \Rightarrow n = 143, \varphi(n) = 120, e = 7 \Rightarrow d = 103$, character `'H'` ($M = 72$) encrypts to $C = 72^7 \bmod 143 = 19$ and decrypts via $19^{103} \bmod 143 = 72$.
 
 ---
 

@@ -33,15 +33,15 @@ def test_modular_arithmetic_and_report_section_3_4_example() -> None:
     sol = chinese_remainder_theorem([2, 3, 2], [3, 5, 7])
     assert sol == 23
 
-    # Exact numerical example from Section 3.4 of the Scientific Research Report:
-    # p = 11, q = 13 => n = 143, phi(n) = 120, e = 7 => d = 103; ASCII 'A' = 65 -> C = 51 -> M = 65
+    # Textbook RSA keypair from Section 3.4 (p = 11, q = 13 => n = 143, phi(n) = 120, e = 7 => d = 103)
+    # Encrypting ASCII 'H' (72): C = 72^7 mod 143 = 19, decrypting: 19^103 mod 143 = 72
     pub, priv = toy_rsa_keygen(p=11, q=13, e=7)
     assert pub == (7, 143)
     assert priv == (103, 143)
-    cipher = toy_rsa_encrypt(65, pub)
-    assert cipher == 51
+    cipher = toy_rsa_encrypt(72, pub)
+    assert cipher == 19
     recovered = toy_rsa_decrypt(cipher, priv)
-    assert recovered == 65
+    assert recovered == 72
 
 
 def test_rsa_oaep_aes_gcm_and_argon2id_salting() -> None:

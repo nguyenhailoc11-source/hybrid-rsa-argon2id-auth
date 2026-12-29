@@ -5,7 +5,7 @@ Implements:
 - Extended Euclidean Algorithm: a*x + b*y = gcd(a, b)
 - Modular Multiplicative Inverse: a^(-1) mod m
 - Chinese Remainder Theorem (CRT) solver for pairwise coprime moduli
-- Textbook RSA demonstration (e.g., p=11, q=13, n=143, e=7, d=103, M=65 -> C=51)
+- Textbook RSA demonstration (e.g., p=11, q=13, n=143, e=7, d=103, M=72 -> C=19)
 
 Authors (Group 9 — Scientific Research, VNU-HUS):
 - Tran Quang Vu
