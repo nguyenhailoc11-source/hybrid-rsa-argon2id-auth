@@ -24,7 +24,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run unit & web endpoint tests
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Run quick benchmark smoke check
         run: python benchmark.py --accounts 20 --logins 100
