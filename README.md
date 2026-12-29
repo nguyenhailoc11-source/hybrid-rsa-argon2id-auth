@@ -1,6 +1,7 @@
 # Hybrid Cryptographic Student Password Authentication System
 
 [![Security QA](https://github.com/nguyenhailoc11-source/hybrid-rsa-argon2id-auth/actions/workflows/ci.yml/badge.svg)](https://github.com/nguyenhailoc11-source/hybrid-rsa-argon2id-auth/actions/workflows/ci.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nguyenhailoc11-source/hybrid-rsa-argon2id-auth/blob/main/notebooks/Hybrid_RSA_Argon2id_Demo.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Cryptography](https://img.shields.io/badge/Security-RSA--OAEP%20%2B%20Argon2id-059669)
 ![Research](https://img.shields.io/badge/VNU--HUS-Scientific%20Research-0F172A)
